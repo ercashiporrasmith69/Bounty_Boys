@@ -29,7 +29,7 @@ A modular, Bash-based recon pipeline for bug bounty hunters. It chains together 
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bounty-boys.git
+git clone https://github.com/ercashiporrasmith69/bounty-boys.git
 cd bounty-boys
 chmod +x setup.sh recon.sh
 ./setup.sh
